@@ -54,7 +54,7 @@ var_dump($dataArray);
 
 The above example will output something similar to:
 
-```
+```php
 array(1) {
     ["Section"]=>
     array(3) {
