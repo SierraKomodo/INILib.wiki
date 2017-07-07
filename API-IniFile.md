@@ -22,9 +22,9 @@ IniFile {
 ```
 
 ## Changelog
-| Version                         | Description |
-| -----------                     | ----------- |
-| [v1.0.0](https://github.com/SierraKomodo/INILib/releases/tag/v1.0.0)                      | `IniFile::Class` Introduced |
+| Version | Description |
+| ----------- | ----------- |
+| [v1.0.0](https://github.com/SierraKomodo/INILib/releases/tag/v1.0.0) | `IniFile::Class` introduced |
 
 ## Table of Contents
 * [IniFile::__construct](API-IniFile-__construct) - Construct a new `IniFile` object
