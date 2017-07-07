@@ -27,12 +27,12 @@ IniFile {
 | [v1.0.0]()                      | `IniFile::Class` Introduced |
 
 ## Table of Contents
-* [IniFile::__construct]() - Construct a new `IniFile` object
-* [IniFile::deleteEntry]() - Deletes a `key=value` pair from a specified section header in memory
-* [IniFile::deleteSection]() - Deletes a full section from memory
-* [IniFile::fetchDataArray]() - Gets the full INI data array from memory
-* [IniFile::fetchEntry]() - Gets a specified `key=value` pair from a specified section header in memory
-* [IniFile::fetchSection]() - Gets a specified section array from memory
-* [IniFile::saveDataToFile]() - Saves configuration data from memory into the INI file
-* [IniFile::setEntry]() - Sets a `key=value` pair in a specified section header in memory
-* [IniFile::setSection]() - Sets a full section in memory
+* [IniFile::__construct](API-IniFile-__construct) - Construct a new `IniFile` object
+* [IniFile::deleteEntry](API-IniFile-deleteEntry) - Deletes a `key=value` pair from a specified section header in memory
+* [IniFile::deleteSection](API-IniFile-deleteSection) - Deletes a full section from memory
+* [IniFile::fetchDataArray](API-IniFile-fetchDataArray) - Gets the full INI data array from memory
+* [IniFile::fetchEntry](API-IniFile-fetchEntry) - Gets a specified `key=value` pair from a specified section header in memory
+* [IniFile::fetchSection](API-IniFile-fetchSection) - Gets a specified section array from memory
+* [IniFile::saveDataToFile](API-IniFile-saveDataToFile) - Saves configuration data from memory into the INI file
+* [IniFile::setEntry](API-IniFile-setEntry) - Sets a `key=value` pair in a specified section header in memory
+* [IniFile::setSection](API-IniFile-setSection) - Sets a full section in memory
