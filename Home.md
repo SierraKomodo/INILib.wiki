@@ -1,0 +1,1 @@
+This wiki will be divided into two main sections - API documentation, and development documentation. API documentation will be focused on information needed to use the INILib library, while the development documentation will be more in-depth information to help with contributing to the project by also explaining the internal workings.
